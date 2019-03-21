@@ -14,7 +14,7 @@ The purpose of this lab is to learn about the use of transistors as switches and
 * Button switch
 * TIP 31C transistor
 * Diode
-* Assembled robot
+* Assembled robot with red board
 * Computer to program Arduino
 * USB cord
 # Assembly Procedures
@@ -30,6 +30,10 @@ List multimeters and other equipment used for testing and creating results.
 # Test Procedures
 How did you test the system to get your results
 # Test Results
-What are your results?
+![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab08/master/circuit%201.png)
+![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab08/master/circuit%202.png)
+![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab08/master/circuit%203.png)
+![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab08/master/circuit%204.png)
+![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab08/master/circuit%205.png)
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
