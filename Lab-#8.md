@@ -4,7 +4,19 @@
 # Summary
 The purpose of this lab is to learn about the use of transistors as switches and current control devices. The procedure consists of six main tasks. The first five tasks are building circuits by following given diagrams, and the final task is writing an Arduino program to control fan speed to the expected states: off in 10 seconds, ramp up in 30 seconds, full speed in 10 seconds, ramp down in 30 seconds, and repeat. To understand how to use transistors as switches and current control devices, transistor switch and current control devices are built one by one with LED and motor, and data (voltage/ current drop through devices) are collected to compare how transistor affect the voltage and current through the devices. Therefore, five different circuits are built: 1) regular switch & LED, 2) transistor switch & LED, 3) current control transistor & LED, 4) transistor switch & motor(a fan), and 5) current control transistor & motor(a fan). Circuit #1, #2, and #4 that have switches are tested when the switch is on/off. Circuit #3 is tested when the LED is dim/bright. Lastly, circuit #5 is tested when the fan rotates slow/fast. 
 # Materials
-List materials used in the lab (not the testing equipment, but that used to build the lab project)
+* Power supply
+* Breadboard
+* Wires
+* Resistors: 270 Ohms, 1K Ohms, and 2.2 Ohms
+* 1K potentiometer
+* LED
+* Table fan
+* Button switch
+* TIP 31C transistor
+* Diode
+* Assembled robot
+* Computer to program Arduino
+* USB cord
 # Assembly Procedures
 Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
