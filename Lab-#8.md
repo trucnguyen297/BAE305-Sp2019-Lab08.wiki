@@ -47,11 +47,17 @@ How did you test the system to get your results
 
 On circuit 1, the current through circuit when it's on is 0.0072 A, and when circuit's off is 0.0052. On circuit 2, the current through circuit when it's on is 0.0064 A, and when circuit's off is 0.0046. The current through circuit 2, which using transistor switch is lower than current through circuit 1, which using regular switch.
 
-2. What is the voltage drop (VCE) across the transistor (Q1) when the LED is on? How does your measured VCE  compare to the ideal or the maximum listed in the datasheet?
+2. What is the voltage drop (VCE) across the transistor (T1) when the LED is on? How does your measured VCE  compare to the ideal or the maximum listed in the datasheet?
 
+The voltage drop across the transistor T1 when the LED is on is 0.024 V. The datasheet mentions a maximum voltage drop (VCE) of 1.2V. Our measured voltage across the transistor is much lower than the datasheet's value.
 
 * Circuit 4:
-1. What is the voltage drop (VCE) across the transistor (Q1) when the motor is on? How does this compare with the circuit that switched the LED?
+1. What is the voltage drop (VCE) across the transistor (T1) when the motor is on? How does this compare with the circuit that switched the LED?
+
+The voltage drop across the transistor T1 when the motor is on is 0.121 V. The voltage drop across the transistor T1 within the circuit that switched the LED (circuit 3) is 3.309 V. Since the LED does not take up much voltage like the motor, the voltage drop in circuit 3 is higher than circuit 4's.
 
 2. How much current is going through the motor? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required?
+
+Current through the motor is 2.046 A. Current through the LED of circuit 3 is 0.0076 A. The current that the LED used is much lower than the current that the motor used. The transistor switch would be required to support the motor directly if the current requirements of the LED was used.
+
 * How does the gain and saturation voltage vary between the circuit configurations?
