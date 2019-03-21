@@ -36,4 +36,10 @@ How did you test the system to get your results
 ![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab08/master/circuit%204.png)
 ![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab08/master/circuit%205.png)
 # Discussion
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
+* Circuit 2:
+1. How does the current through the button compare between circuits 1 and 2?
+2. What is the voltage drop (VCE) across the transistor (Q1) when the LED is on? How does your measured VCE  compare to the ideal or the maximum listed in the datasheet?
+* Circuit 4:
+1. What is the voltage drop (VCE) across the transistor (Q1) when the motor is on? How does this compare with the circuit that switched the LED?
+2. How much current is going through the motor? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required?
+* How does the gain and saturation voltage vary between the circuit configurations?
