@@ -31,10 +31,14 @@ List multimeters and other equipment used for testing and creating results.
 How did you test the system to get your results
 # Test Results
 ![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab08/master/circuit%201.png)
+
 ![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab08/master/circuit%202.png)
+
 ![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab08/master/circuit%203.png)
 ![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab08/master/circuit%203%2C%20graph.png)
+
 ![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab08/master/circuit%204.png)
+
 ![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab08/master/circuit%205.png)
 ![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab08/master/circuit%205%2C%20graph.png)
 # Discussion
