@@ -45,7 +45,11 @@ How did you test the system to get your results
 * Circuit 2:
 1. How does the current through the button compare between circuits 1 and 2?
 
+On circuit 1, the current through circuit when it's on is 0.0072 A, and when circuit's off is 0.0052. On circuit 2, the current through circuit when it's on is 0.0064 A, and when circuit's off is 0.0046. The current through circuit 2, which using transistor switch is lower than current through circuit 1, which using regular switch.
+
 2. What is the voltage drop (VCE) across the transistor (Q1) when the LED is on? How does your measured VCE  compare to the ideal or the maximum listed in the datasheet?
+
+
 * Circuit 4:
 1. What is the voltage drop (VCE) across the transistor (Q1) when the motor is on? How does this compare with the circuit that switched the LED?
 
