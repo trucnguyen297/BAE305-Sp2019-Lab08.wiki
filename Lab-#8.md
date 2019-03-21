@@ -47,5 +47,6 @@ How did you test the system to get your results
 2. What is the voltage drop (VCE) across the transistor (Q1) when the LED is on? How does your measured VCE  compare to the ideal or the maximum listed in the datasheet?
 * Circuit 4:
 1. What is the voltage drop (VCE) across the transistor (Q1) when the motor is on? How does this compare with the circuit that switched the LED?
+
 2. How much current is going through the motor? How does this compare to the current that the LED circuit used? If the switch was only just barely able to meet the current requirements of the LED, could it support the motor directly or would the transistor switch be required?
 * How does the gain and saturation voltage vary between the circuit configurations?
