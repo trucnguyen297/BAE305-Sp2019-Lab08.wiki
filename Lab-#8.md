@@ -22,6 +22,9 @@ The purpose of this lab is to learn about the use of transistors as switches and
 2. Create a table to record all of the measurements of the actual values of resistors and capacitors. You should set one column as the written value and one as the actual value. 
 3. Measure the actual values of all of the resistors and capacitors to use in the theoretical calculations. 
 4.Build Circuit 1 (displayed below).
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab08/blob/master/circuit1schematic.png)
+
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab08/blob/master/circuit1actual.jpg)
 
 5. Measure the voltages at each test point. To do so, connect a wire to ground and set one lead of the digital multimeter to this wire. Then connect a wire to the test point and set the other lead to this wire. 
 6. Record the voltages that you measure in the table given, table 2. Note that in this table, the switch on is when the voltage source is supplying voltage to the circuit and switch off is when the voltage source is off. 
@@ -29,6 +32,9 @@ The purpose of this lab is to learn about the use of transistors as switches and
 8. Calculate the currents through the various components via ohm’s law. (I = V/R) Note that the voltages and resistances you will you in your calculations should be the voltages and resistances that you measured. 
 
 9. Build Circuit 2 (displayed below).
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab08/blob/master/circuit2schematic.png)
+
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab08/blob/master/circuit2actual.jpg)
 
 10. Measure the voltages at each test point. To do so, connect a wire to ground and set one lead of the digital multimeter to this wire. Then connect a wire to the test point and set the other lead to this wire. 
 11. Record the voltages that you measure in the table given, table 2. Note that in this table, the switch on is when the voltage source is supplying voltage to the circuit and switch off is when the voltage source is off. 
@@ -36,6 +42,9 @@ The purpose of this lab is to learn about the use of transistors as switches and
 13. Calculate the currents through the various components via ohm’s law. (I = V/R) Note that the voltages and resistances you will you in your calculations should be the voltages and resistances that you measured. 
 
 14. Build Circuit 3 (displayed below).
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab08/blob/master/circuit3schematic.png)
+
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab08/blob/master/circuit3actual.jpg)
 
 15. For this part of the lab, there are the test points and then there are the settings at each test point. You should record your data at six different settings which include 1 LED Dim, 1 LED Bright, and 4 midpoint settings. The LED Dim setting is when the LED shines the dimmest light you can see and the LED Bright setting is when the LED voltage at T2 is not changing. To determine when you reach the LED Bright setting, attach a digital multimeter to T2 and read the voltage when you change your settings. When the voltage is not changing, you have reached LED Bright. Also, when recording the data for this circuit, it is best to set your setting and record all of the data needed and then change the setting and repeat. 
 16. Measure the voltages at each setting for each test point. To do so, connect a wire to ground and set one lead of the digital multimeter to this wire. Then connect a wire to the test point and set the other lead to this wire. 
@@ -45,6 +54,9 @@ The purpose of this lab is to learn about the use of transistors as switches and
 20. Calculate the gain at each setting. Do this by dividing the current of the LED1 by the current of R2. 
 
 21. Build Circuit 4 (displayed below).
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab08/blob/master/circuit4schematic.png)
+
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab08/blob/master/circuit4actual.jpg)
 
 22. Measure the voltages at each test point. To do so, connect a wire to ground and set one lead of the digital multimeter to this wire. Then connect a wire to the test point and set the other lead to this wire. 
 23. Record the voltages that you measure in the table given, table 2. Note that in this table, the switch on is when the voltage source is supplying voltage to the circuit and switch off is when the voltage source is off. 
@@ -52,6 +64,9 @@ The purpose of this lab is to learn about the use of transistors as switches and
 25. Calculate the currents through the various components via ohm’s law. (I = V/R) Note that the voltages and resistances you will you in your calculations should be the voltages and resistances that you measured. 
 
 26. Build Circuit 5 (displayed below).
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab08/blob/master/circuit5schematic.png)
+
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab08/blob/master/circuit5actual.jpg)
 
 27. For this part of the lab, there are the test points and then there are the settings at each test point. You should record your data at six different settings which include 1 Fan Slow, 1 Fan Fast, and 4 midpoint settings. The Fan Slow setting is when the the fan just barely starts to move and the Fan Fast is when the voltage level is at the lowest where the Fan appears to reach full speed. One thing to note is that if the voltage at T2 is not changing, the speed is not changing. This information will allow you to determine the six setting points. 
 
