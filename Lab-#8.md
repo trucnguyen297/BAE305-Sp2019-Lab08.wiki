@@ -21,7 +21,8 @@ The purpose of this lab is to learn about the use of transistors as switches and
 1. To start the lab, gather all of the equipment listed in materials. 
 2. Create a table to record all of the measurements of the actual values of resistors and capacitors. You should set one column as the written value and one as the actual value. 
 3. Measure the actual values of all of the resistors and capacitors to use in the theoretical calculations. 
-4.Build Circuit 1 (displayed below).
+4.Build Circuit 1 (schematic and actual build displayed below).
+
 ![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab08/blob/master/circuit1schematic.png)
 
 ![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab08/blob/master/circuit1actual.jpg)
@@ -31,7 +32,7 @@ The purpose of this lab is to learn about the use of transistors as switches and
 7. Calculate the voltage drop across a component. Do this by subtracting the voltages of the two test points surrounding the component. 
 8. Calculate the currents through the various components via ohm’s law. (I = V/R) Note that the voltages and resistances you will you in your calculations should be the voltages and resistances that you measured. 
 
-9. Build Circuit 2 (displayed below).
+9. Build Circuit 2 (schematic and actual build displayed below).
 ![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab08/blob/master/circuit2schematic.png)
 
 ![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab08/blob/master/circuit2actual.jpg)
@@ -41,7 +42,7 @@ The purpose of this lab is to learn about the use of transistors as switches and
 12. Calculate the voltage drop across a component. Do this by subtracting the voltages of the two test points surrounding the component. 
 13. Calculate the currents through the various components via ohm’s law. (I = V/R) Note that the voltages and resistances you will you in your calculations should be the voltages and resistances that you measured. 
 
-14. Build Circuit 3 (displayed below).
+14. Build Circuit 3 (schematic and actual build displayed below).
 ![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab08/blob/master/circuit3schematic.png)
 
 ![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab08/blob/master/circuit3actual.jpg)
@@ -53,7 +54,7 @@ The purpose of this lab is to learn about the use of transistors as switches and
 19. Calculate the currents through the various components at each setting via ohm’s law. (I = V/R) Note that the voltages and resistances you will you in your calculations should be the voltages and resistances that you measured. 
 20. Calculate the gain at each setting. Do this by dividing the current of the LED1 by the current of R2. 
 
-21. Build Circuit 4 (displayed below).
+21. Build Circuit 4 (schematic and actual build displayed below).
 ![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab08/blob/master/circuit4schematic.png)
 
 ![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab08/blob/master/circuit4actual.jpg)
@@ -63,7 +64,7 @@ The purpose of this lab is to learn about the use of transistors as switches and
 24. Calculate the voltage drop across a component. Do this by subtracting the voltages of the two test points surrounding the component. 
 25. Calculate the currents through the various components via ohm’s law. (I = V/R) Note that the voltages and resistances you will you in your calculations should be the voltages and resistances that you measured. 
 
-26. Build Circuit 5 (displayed below).
+26. Build Circuit 5 (schematic and actual build displayed below).
 ![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab08/blob/master/circuit5schematic.png)
 
 ![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab08/blob/master/circuit5actual.jpg)
