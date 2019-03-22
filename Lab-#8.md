@@ -61,3 +61,5 @@ The voltage drop across the transistor T1 when the motor is on is 0.121 V. The v
 Current through the motor is 2.046 A. Current through the LED of circuit 3 is 0.0076 A. The current that the LED used is much lower than the current that the motor used. The transistor switch would be required to support the motor directly if the current requirements of the LED was used.
 
 * How does the gain and saturation voltage vary between the circuit configurations?
+
+Gain calculated from circuit 5 is much higher than gain calculated from circuit 3. The saturation voltage we collected were quite high when the LED is dim and the motor is low, but when the LED is bright and the motor is fast, the saturation voltage is low.
