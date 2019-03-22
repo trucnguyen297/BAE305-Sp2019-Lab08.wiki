@@ -65,9 +65,10 @@ The purpose of this lab is to learn about the use of transistors as switches and
 34. Run your code. It is successful when it meets the criteria in step 32. 
 
 # Test Equipment
-List multimeters and other equipment used for testing and creating results.
+* Digital Multimeter
+* Stopwatch
 # Test Procedures
-How did you test the system to get your results
+For circuits 1-5, there were no test procedures. We just had to record data and change the settings to record a range of data points. However, for the modified circuit 5 with the fan. The code was tested via a digital multimeter to ensure that the code was set to the correct voltages and a stopwatch to make sure that the fan would do the correct actions for the correct amount of time. 
 # Test Results
 ![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab08/master/circuit%201.png)
 
