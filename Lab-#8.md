@@ -79,6 +79,9 @@ The purpose of this lab is to learn about the use of transistors as switches and
 32. Write an arduino code that controls the fan speed. The fan should be off for 10 seconds, ramp up for 30 seconds, be at full speed for 10 seconds, ramp down for 30 seconds, and repeat. 
 33. Change the potentiometer out in circuit 5 for the arduino. Attach the Arduino to the circuit by connecting a PWM cable to T6.
 34. Run your code. It is successful when it meets the criteria in step 32. 
+Note: The code could look like this: 
+
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab08/blob/master/code.png)
 
 # Test Equipment
 * Digital Multimeter
